@@ -3,7 +3,7 @@ Welcome to the nearest-restuarent wiki!
 ## Backend:
 **Language** : Node - v8.9.4
 
-**Package Manager **: NPM - v6.8.0
+**Package Manager**: NPM - v6.8.0
 
 **Framework** : LoopBack - v3.x
 
